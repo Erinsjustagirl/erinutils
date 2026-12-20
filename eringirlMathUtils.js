@@ -178,6 +178,16 @@
                     "text": "flip coin",
                     "blockType": "reporter",
                     "arguments": {}
+                }, {
+                    "opcode": "block_2a1025cf05a97631",
+                    "text": "[04ec2e0fdd648175] to number",
+                    "blockType": "reporter",
+                    "arguments": {
+                        "04ec2e0fdd648175": {
+                            "type": "string",
+                            "defaultValue": "5"
+                        }
+                    }
                 }]
             }
         }
@@ -231,12 +241,18 @@
         async block_f102da8513e2c161(args) {
             return ((Math.random() > .5))
         }
+        async block_2a1025cf05a97631(args) {
+            return (Scratch.Cast.toNumber(args["04ec2e0fdd648175"]))
+        }
     }
 
     let extension = new Extension();
     // code compiled from erinforge
     // i felt like adding the multiples of block to
     // what would otherwise be a bool utils block
+
+    Scratch.extensions.register(extension);
+})(Scratch);
 
     Scratch.extensions.register(extension);
 })(Scratch);
