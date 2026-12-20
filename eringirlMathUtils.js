@@ -253,6 +253,3 @@
 
     Scratch.extensions.register(extension);
 })(Scratch);
-
-    Scratch.extensions.register(extension);
-})(Scratch);
